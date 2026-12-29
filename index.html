@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UnderwritePro - Insurance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>📊 UnderwritePro</h2>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#applications">Applications</a>
+            <a href="#risk">Risk Assessment</a>
+            <a href="#guidelines">Guidelines</a>
+            <a href="#decisions">Decision Management</a>
+            <a href="#policies">Policy Issuance</a>
+            <a href="#documents">Documents</a>
+            <a href="#reports">Reports</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Insurance Underwriting System</h2>
+            <span>Welcome, Admin</span>
+        </header>
+
+        <section id="dashboard">
+            <h1>Dashboard</h1>
+            <p>Overview of insurance applications and risk analysis.</p>
+
+<div class="stats">
+    <div class="card">
+        <h3>Total Applications</h3>
+        <p id="totalCount">120</p>
+    </div>
+    <div class="card">
+        <h3>Pending Reviews</h3>
+        <p id="pendingCount">35</p>
+    </div>
+    <div class="card">
+        <h3>Approved</h3>
+        <p id="approvedCount">65</p>
+    </div>
+    <div class="card">
+        <h3>Rejected</h3>
+        <p id="rejectedCount">20</p>
+    </div>
+</div>
+</section>
+
+<section id="applications">
+    <h2>Application Management</h2>
+
+    <input type="text" id="searchInput"
+           placeholder="Search applications...">
+
+    <h3>Add New Application</h3>
+
+    <form id="applicationForm">
+        <input type="text" id="appName"
+               placeholder="Applicant Name" required>
+
+        <input type="number" id="appAge"
+               placeholder="Age" min="18" required>
+
+        <input type="email" id="appEmail"
+               placeholder="Email Address" required>
+
+        <input type="tel" id="appPhone"
+               placeholder="Phone Number" required>
+
+        <select id="insuranceType" required>
+            <option value="">Select Insurance Type</option>
+            <option value="Life Insurance">Life Insurance</option>
+            <option value="Health Insurance">Health Insurance</option>
+            <option value="Vehicle Insurance">Vehicle Insurance</option>
+        </select>
+
+        <button type="submit">Add Application</button>
+    </form>
+
+    <h3>Application List</h3>
+    <div id="applicationList">
+        <p>No applications added yet.</p>
+    </div>
+</section>
+
+
+<section id="risk">
+    <h2>Risk Assessment</h2>
+    <p>Calculate a sample educational risk score.</p>
+
+    <form id="riskForm">
+        <label>Applicant Age</label>
+        <input type="number" id="riskAge"
+               placeholder="Enter age" min="18" required>
+
+        <label>Insurance Type</label>
+        <select id="riskType" required>
+            <option value="">Select Insurance</option>
+            <option value="Life Insurance">Life Insurance</option>
+            <option value="Health Insurance">Health Insurance</option>
+            <option value="Vehicle Insurance">Vehicle Insurance</option>
+        </select>
+
+        <button type="submit">Calculate Risk</button>
+    </form>
+
+    <div id="riskResult">
+        <p>Risk score will appear here.</p>
+    </div>
+</section>
+
+        <section id="guidelines">
+            <h2>Underwriting Guidelines</h2>
+            <p>Manage insurance rules and eligibility criteria.</p>
+        </section>
+
+        <section id="decisions">
+            <h2>Decision Management</h2>
+            <button>Approve</button>
+            <button>Decline</button>
+            <button>Request More Information</button>
+        </section>
+
+        <section id="policies">
+            <h2>Policy Issuance</h2>
+            <p>Manage approved insurance policies.</p>
+        </section>
+
+        <section id="documents">
+            <h2>Document Management</h2>
+            <input type="file">
+        </section>
+
+        <section id="reports">
+            <h2>Reports</h2>
+            <p>View underwriting and risk analysis reports.</p>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
